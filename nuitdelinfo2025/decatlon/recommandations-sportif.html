@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recommandations - Profil Sportif</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img src="image/logonird.png" alt="logo nird" class="logo-nird"></a>
+            <ul class="nav-bar">
+                <li><a href="rse.html">rse</a></li>
+                <li><a href="hergonomie.html">hergonomie simple</a></li>
+                <li><a href="decathlon.html">decathlon</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div id="questionnaire-container">
+        <header>
+            <h1>Conseil Sport & Santé Decathlon</h1>
+            <p>Profil et Catalogue Personnalisé</p>
+        </header>
+        <main>
+            <h2 style="color: var(--color-accent);">🚀 Votre Profil : SPORTIF (Performance & Récupération)</h2>
+            <p>Vous êtes jeune, très actif, et vous mettez votre corps à rude épreuve ! La récupération est la clé pour éviter les blessures et maintenir votre niveau de performance. Voici nos outils essentiels.</p>
+
+            <h3>Nos suggestions pour votre Profil "Sportif"</h3>
+            <div id="main-recommendations" class="recommendation-list">
+                <div class="recommendation-item">
+                    <h4>Electro stimulateur Duo Tens</h4>
+                    <p>Un outil indispensable pour la récupération musculaire et le soulagement des tensions.</p>
+                    <a href="https://www.decathlon.fr/p/mp/globus/electroestimulador-duo-tens/_/R-p-d428b0c2-b147-4dcf-bdf8-a0042d2b5dc0?mc=d428b0c2-b147-4dcf-bdf8-a0042d2b5dc0_c4&c=blanc" target="_blank" title="Electro stimulateur Duo Tens">
+                        <img 
+                            src="../image/decathlon/Sportif/electroestimulateur.avif" 
+                            alt="Un outil indispensable pour la récupération musculaire et le soulagement des tensions." 
+                            style="width: 100%; max-width: 200px; height: auto; border-radius: 8px; cursor: pointer; display: block;"
+                        />
+                    </a>
+                </div>
+
+                <div class="recommendation-item">
+                    <h4>Boisson Protéinée de Récupération</h4>
+                    <p>Optimisez la réparation musculaire et reconstituez vos réserves énergétiques après l'effort.</p>
+                    <a href="https://www.decathlon.fr/p/boisson-proteinee-de-recuperation-sportive-en-poudre-chocolat-1-5kg/_/R-p-197127?mc=8409322"  target="_blank" title="Boisson Protéinée de Récupération">
+                        <img 
+                            src="../image/decathlon/Sportif/boisson_proteinee.avif" 
+                            alt="Optimisez la réparation musculaire et reconstituez vos réserves énergétiques après l'effort." 
+                            style="width: 100%; max-width: 200px; height: auto; border-radius: 8px; cursor: pointer; display: block;"
+                        />
+                    </a>
+                </div>
+                
+                </div>
+
+            <hr style="margin: 30px 0; border-color: var(--color-border);" />
+
+            <div id="conditional-recommendations">
+                <h3>Articles Complémentaires Personnalisés (Posture & Santé)</h3>
+                <p>Analyse en cours des besoins spécifiques (santé, charges lourdes)...</p>
+            </div>
+            
+            <footer>
+                <button type="button" onclick="localStorage.removeItem('finalFormData'); window.location.href='questionnaire.html';" class="btn-primary">
+                    Terminer et Recommencer
+                </button>
+            </footer>
+        </main>
+    </div>
+    
+    <script src="conditional-recommendation.js"></script>
+</body>
+</html>
